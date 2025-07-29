@@ -10,10 +10,10 @@ This Lenny-app is maintained by the ArchiveLabs. which is client app example for
   
 ## Development Setup 
 
-1. Start the enviroment by running the below command, for more check [Lenny-app Wiki](https://github.com/ArchiveLabs/lenny-app/wiki/Setup)
+1. Start your Development enviroment by running the below command, for more check [Lenny-app Wiki](https://github.com/ArchiveLabs/lenny-app/wiki/Setup)
    
    ```bash
-   npm run dev
+   pnpm run dev
    ```
 2. Make sure you have your own Lenny setup running on your machine [Link](https://github.com/ArchiveLabs/lenny?tab=readme-ov-file#installation)
    
@@ -23,6 +23,21 @@ This Lenny-app is maintained by the ArchiveLabs. which is client app example for
    ./run.sh --public --preload  
    ```
    This will add 800+ books inside your [Lenny](https://github.com/ArchiveLabs/lenny). Feel free to check the Github Docs for Lenny.
+
+## Development Setup 
+
+1. Start your Production enviroment by running the below command, for more check [Lenny-app Wiki](https://github.com/ArchiveLabs/lenny-app/wiki/Setup)
+   
+   ```bash
+   pnpm run build
+   ```
+2. Make sure you have your own Lenny setup running on your machine [Link](https://github.com/ArchiveLabs/lenny?tab=readme-ov-file#installation)
+   
+   ```bash
+  curl -fsSL https://raw.githubusercontent.com/ArchiveLabs/lenny/refs/heads/main/install.sh | sudo sh
+   ```
+   This will add 800+ books inside your [Lenny](https://github.com/ArchiveLabs/lenny). Feel free to check the Github Docs for Lenny.
+
 
 ## Pilot
 
