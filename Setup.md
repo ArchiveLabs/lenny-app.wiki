@@ -59,6 +59,28 @@ This Turborepo has some additional tools already setup for you:
 - [ESLint](https://eslint.org/) for code linting
 - [Prettier](https://prettier.io) for code formatting
 
+## Adding shadcn/ui components
+
+This is an example to add components to you app, run the following command at the root of your `web` and `Docs` app:
+
+```bash
+pnpm dlx shadcn@latest add button -c apps/web
+```
+
+This will place the ui components in the `packages/ui/src/components` directory.
+
+## Tailwind
+
+The `tailwind.config.ts` and `globals.css` are already set up to use the components from the `ui` package.
+
+## Using components
+
+Example to use the components in you app, import them from the `ui` package.
+
+```tsx
+import { Button } from "@workspace/ui/components/button"
+```
+
 ### Apps and Packages
 
 - `docs`: a [Next.js](https://nextjs.org/) app for Lenny 
